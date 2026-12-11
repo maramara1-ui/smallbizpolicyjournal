@@ -8,3 +8,5 @@ User-agent: Daumoa
 Allow: /
 
 Sitemap: https://smallbizpolicyjournal.co.kr/sitemap.xml
+
+#DaumWebMasterTool:c36708eb27cbb8a527271124170f520ff787bfad426f4ceaf9c7d016330b74a6
