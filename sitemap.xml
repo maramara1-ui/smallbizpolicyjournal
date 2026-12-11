@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://smallbizpolicyjournal.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://smallbizpolicyjournal.co.kr/images/sb-8.jpg</image:loc>
+      <image:title>25만원 경영안정 바우처 18일 마감…연말 사용 체크리스트</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://smallbizpolicyjournal.co.kr/images/sb-7.jpg</image:loc>
       <image:title>성실납세가 신용이 된다…소기업이 챙길 세정 지원</image:title>
