@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://smallbizpolicyjournal.co.kr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://smallbizpolicyjournal.co.kr/images/sb-9.jpg</image:loc>
+      <image:title>‘모두의 창업’ 2만 명·창업도시 10곳…재도전 문턱도 낮춘다</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://smallbizpolicyjournal.co.kr/images/sb-8.jpg</image:loc>
       <image:title>25만원 경영안정 바우처 18일 마감…연말 사용 체크리스트</image:title>
